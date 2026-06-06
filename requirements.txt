@@ -1,0 +1,4 @@
+pandas==3.0.1
+SQLAlchemy==2.0.48
+requests==2.31.0
+deep-translator==1.11.4
